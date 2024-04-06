@@ -45,6 +45,8 @@
 ## 프로젝트 구조
 
 - `accounts` 앱: 사용자 인증 및 프로필 관리
+- `comments` 앱: 댓글/대댓글 CRUD 
+- `config` 앱: 프로젝트 기본 세팅
 - `posts` 앱: 게시글 CRUD
-- `comment` 앱: 댓글/대댓글 CRUD 
+
 
