@@ -47,6 +47,4 @@
 - `accounts` 앱: 사용자 인증 및 프로필 관리
 - `posts` 앱: 게시글 CRUD
 - `comment` 앱: 댓글/대댓글 CRUD 
-- `templates` 디렉터리: 전체 프로젝트에서 공유되는 기본 템플릿 (Bootstrap, HTML)
-- `static` 디렉터리: 정적 파일 (Bootstrap, CSS, JS)
 
